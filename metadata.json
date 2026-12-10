@@ -1,0 +1,6 @@
+{
+  "name": "TexVision AI",
+  "description": "Offline textile fabric defect detection with custom TensorFlow Lite model interface, camera/gallery capture, defect localization, and scan history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

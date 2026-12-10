@@ -1,0 +1,5 @@
+stain
+dirt
+hole
+tear
+weaving_defect

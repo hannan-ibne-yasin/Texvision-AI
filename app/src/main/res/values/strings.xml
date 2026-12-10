@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TexVision AI</string>
+    <string name="app_subtitle">Fabric Defect Detection</string>
+    <string name="nav_inspect">Inspect</string>
+    <string name="nav_history">History</string>
+    <string name="nav_model">Model</string>
+    <string name="action_camera_capture">Camera</string>
+    <string name="action_gallery_select">Gallery</string>
+    <string name="action_analyze_fabric">Analyze Fabric</string>
+    <string name="action_import_model">Import .tflite Model</string>
+    <string name="model_status_not_integrated">Model Not Integrated</string>
+    <string name="model_status_ready">Offline TFLite Ready</string>
+    <string name="model_not_integrated_title">Trained Model Not Integrated</string>
+    <string name="model_not_integrated_body">No trained TensorFlow Lite (.tflite) model is bundled or loaded. TexVision AI does not generate fake or simulated detections. Place your trained model at assets/models/texvision_defect_detector.tflite or import a .tflite file from device storage to run offline inference.</string>
+</resources>
